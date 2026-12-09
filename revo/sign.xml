@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <!DOCTYPE vortaro SYSTEM "../dtd/vokoxml.dtd">
 <vortaro>
-<art mrk="$Id: sign.xml,v 1.196 2026/10/05 14:30:35 revo Exp $">
+<art mrk="$Id: sign.xml,v 1.197 2026/12/09 17:56:16 revo Exp $">
 <kap>
   <ofc>*</ofc>
   <rad>sign</rad>/o
@@ -35,6 +35,7 @@
           <trd>&#12356;&#12356;&#20806;&#12375; <pr>&#12356;&#12356;&#12365;&#12374;&#12375;</pr></trd>
         </trdgrp>
         <trd lng="nl">een goed teken</trd>
+        <trd lng="pl">dobry <ind>znak</ind></trd>
         <trd lng="pt">um bom sinal</trd>
       </ekz><ekz>
         li faradis <tld/>ojn per la mano, levadis la &ccirc;apelon kaj
@@ -178,7 +179,7 @@
         <ind>vi&scirc;<tld/>o</ind> <klr>(Askio 127, <frm>DEL</frm>)</klr>
         <trd lng="de">L&ouml;schzeichen</trd>
         <trd lng="id"><baz>tanda</baz>tanda hapus</trd>
-        <trd lng="pl">znak Delete</trd>
+        <trd lng="pl">znak delete</trd>
       </ekz>
       <ekz>
         pep<tld/>o <klr>(Askio 7, <frm>BEL</frm>)</klr>
@@ -639,6 +640,7 @@
        <trd>jelk&eacute;szlet</trd>,
        <trd>karakterk&eacute;szlet</trd>
     </trdgrp>
+    <trd lng="pl">zestaw <ind>znak&oacute;w</ind></trd>
     <trd lng="ru">&c_n;&c_a;&c_b;&c_o;&c_r; &c_l;&c_i;&c_t;&c_je;&c_r;</trd>
     <trdgrp lng="zh">
       <trd>&#x5B57;&#x96C6; <pr>z&igrave;j&iacute;</pr></trd>,
@@ -1074,10 +1076,11 @@
     <trd>signe auxiliaire</trd>,
     <trd>signe de ponctuation</trd>
   </trdgrp>
-<trdgrp lng="id">
-  <trd>tanda baca</trd>,
-  <trd>tanda bantu</trd>
-</trdgrp>
+  <trdgrp lng="id">
+    <trd>tanda baca</trd>,
+    <trd>tanda bantu</trd>
+  </trdgrp>
+  <trd lng="pl">znak pomocniczy</trd>
 </drv>
 
 <drv mrk="sign.kontraux0a">
@@ -1109,7 +1112,7 @@
   <trd lng="fr">de <ind>signe</ind> contraire</trd>
   <trd lng="hu">ellenkez&odblac; <ind>el&odblac;jel&udblac;</ind></trd>
   <trd lng="id">beda tanda</trd>
-  <trd lng="pl">przeciwny</trd>
+  <trd lng="pl">znak przeciwny</trd>
   <trd lng="ru">&c_p;&c_r;&c_o;&c_t;&c_i;&c_v;&c_o;&c_p;&c_o;&c_l;&c_o;&c_zh;&c_n;&c_o;&c_g;&c_o;
   <ind>&c_z;&c_n;&c_a;&c_k;&c_a;</ind></trd>
 </drv>
@@ -1325,15 +1328,17 @@
       </ekz>
     </dif>
     <trd lng="be">&c_zh;&c_a;&c_g;&c_n;&c_a;&c_c;&c_mol;</trd>
-  <trdgrp lng="ca">
-    <trd>signar</trd>,
-    <trd>persignar</trd>
-  </trdgrp>
+    <trdgrp lng="ca">
+      <trd>signar</trd>,
+      <trd>persignar</trd>
+    </trdgrp>
+    <trd lng="pl">znak krzy&zdot;a</trd>
     <trdgrp lng="ru">
       <trd>&c_p;&c_je;&c_r;&c_je;&c_k;&c_r;&c_je;&c_s;&c_t;&c_i;&c_t;&c_mol;</trd>,
       <trd>&c_o;&c_s;&c_je;&c_n;&c_i;&c_t;&c_mol; &c_k;&c_r;&c_je;&c_s;&c_t;&c_o;&c_m;</trd>
     </trdgrp>
     </subsnc>
+
     <subsnc mrk="sign.kruco0i.KRI_sin">
       <gra><vspec>ntr</vspec></gra>
       <dif>
@@ -1423,10 +1428,11 @@
       </ekz>
     </dif>
     <trd lng="ca">punt de llibre</trd>
-  <trdgrp lng="id">
-    <trd><baz>batas</baz>pembatas buku</trd>,
-    <trd><baz>tanda</baz>penanda buku</trd>
-  </trdgrp>
+    <trdgrp lng="id">
+      <trd><baz>batas</baz>pembatas buku</trd>,
+      <trd><baz>tanda</baz>penanda buku</trd>
+     </trdgrp>
+     <trd lng="pl">zak&lstroke;adka do ksi&aogonek;&zdot;ki</trd>
   </snc>
   <snc mrk="sign.lego0o.RET">
     <uzo tip="fak">RET</uzo>
@@ -1466,6 +1472,7 @@
   <trd lng="de">Lesezeichen</trd>
   <trd lng="en">bookmark</trd>
   <trd lng="fr">marque-page</trd>
+  <trd lng="pl">zak&lstroke;adka</trd>
   <trd lng="ru">&c_z;&c_a;&c_k;&c_l;&c_a;&c_d;&c_k;&c_a;</trd>
 </drv>
 
@@ -1610,6 +1617,7 @@
   </snc>
   <trd lng="de">Operationszeichen</trd>
   <trd lng="en">operator <klr>(mathematics)</klr></trd>
+  <trd lng="pl">znak operacji <klr>(matematyka)</klr></trd>
 </drv>
 
 <drv mrk="sign.pied0o">
@@ -1943,7 +1951,8 @@
   </snc>
   <trd lng="be">&c_s;&c_k;&c_l;&c_a;&c_d;&c_o;&c_v;&c_y; <ind>&c_z;&c_n;&c_a;&c_k;</ind></trd>
   <trd lng="fr">signe syllabique</trd>
-<trd lng="id">karakter silabik</trd>
+  <trd lng="id">karakter silabik</trd>
+  <trd lng="pl">znak sylabiczny</trd>
 </drv>
 
 <drv mrk="sign.skrib0o">
@@ -2221,7 +2230,8 @@
     <trd>vital sign</trd>
   </trdgrp>
   <trd lng="fr">signe de vie</trd>
-<trd lng="id">tanda kehidupan</trd>
+  <trd lng="id">tanda kehidupan</trd>
+  <trd lng="pl">znak &zdot;ycia</trd>
 </drv>
 
 <drv mrk="sign.voj0o">
@@ -2398,10 +2408,12 @@
     <trd>&#20809;&#x5B78;&#x5B57;&#x7B26;&#x8B58;&#21029; <pr>gu&amacron;ngxu&eacute;z&igrave;f&uacute;sh&iacute;bi&eacute;</pr></trd>
   </trdgrp>
 </drv>
-
 </art>
 <!--
 $Log$
+versio 1.197 2026/12/09 17:56:16
+Vito Redsky: +trd pl 
+
 versio 1.196 2026/10/05 14:30:35
 Sam Penter: aldonis fonton kaj tradukojn por "bona signo"
 
@@ -2421,7 +2433,5 @@ versio 1.191 2026/07/13 05:23:22
 revo: movu drv sign.0osxangxo al sxangx/
 
 versio 1.190 2026/07/12 19:19:45
-Wolfram Diestel: remetis ~aro snc EVI, aldonitan de Sergio (necesis unue ripari la kodi&gcirc;on de la
-cetera artikolo)
 -->
 </vortaro>
