@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <!DOCTYPE vortaro SYSTEM "../dtd/vokoxml.dtd">
 <vortaro>
-<art mrk="$Id: tomat.xml,v 1.36 2025/03/08 14:15:15 revo Exp $">
+<art mrk="$Id: tomat.xml,v 1.37 2026/12/11 18:01:57 revo Exp $">
 <kap>
   <ofc>1</ofc>
   <rad>tomat</rad>/o
@@ -13,6 +13,20 @@
     <dif>
       Frukto de <tld/>ujo:
       <ekz>
+        vi tiel senkompare fritas kolbasetan far&ccirc;on en <tld/>oj
+        <fnt>
+          <bib>LSB</bib>
+          <lok>Amo &Ccirc;iama</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        kolbasetoj en <tld/>a sa&ubreve;co
+        <fnt>
+          <bib>MkM</bib>
+          <lok>7</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
         mia viza&gcirc;o i&gcirc;os ru&gcirc;a kiel <tld/>o
         <fnt><bib>Gerda</bib>, <lok>&ccirc;apitro 8a</lok></fnt>.
       </ekz>
@@ -23,9 +37,7 @@
     </trdgrp>
   </snc>
   <snc mrk="tomat.0o.BOT">
-    <dif>
-      <ref tip="dif" cel="tomat.0ujo"><tld lit="T"/>ujo</ref>.
-    </dif>
+    <ref tip="dif" cel="tomat.0ujo"><tld/>ujo</ref>
     <trd lng="ca">tomaquera</trd>
   </snc>
   <trdgrp lng="be">
@@ -63,10 +75,10 @@
     <trd>&#x442;&#x43E;&#x43C;&#x430;&#x442;</trd>
   </trdgrp>
   <trdgrp lng="zh">
-    <trd>&#x756A;&#x8304; <pr>f&#x101;nqi&#xE9;</pr></trd>,
-    <trd>&#x897F;&#x7D05;&#x67FF; <pr>x&#x12B;h&#xF3;ngsh&#xEC;</pr></trd>,
-    <trd>&#x897F;&#x7EA2;&#x67FF; <pr>x&#x12B;h&#xF3;ngsh&#xEC;</pr></trd>,
-    <trd>&#x8543;&#x8304; <pr>f&#x101;nqi&#xE9;</pr></trd>
+    <trd>&#x756A;&#x8304; <pr>f&#x101;nqi&eacute;</pr></trd>,
+    <trd>&#x897F;&#x7D05;&#x67FF; <pr>x&#x12B;h&oacute;ngsh&igrave;</pr></trd>,
+    <trd>&#x897F;&#x7EA2;&#x67FF; <pr>x&#x12B;h&oacute;ngsh&igrave;</pr></trd>,
+    <trd>&#x8543;&#x8304; <pr>f&#x101;nqi&eacute;</pr></trd>
   </trdgrp>
 </drv>
 
@@ -75,17 +87,25 @@
   <snc mrk="tomat.0ujo.BOT">
     <uzo tip="fak">BOT</uzo>
     <dif>
-      <ref tip="lst" cel="genr.0o.BIO" lst="voko:botanikaj_specioj">Specio</ref> de <ref tip="super" cel="solan.0o">solano</ref>
+      <ref tip="lst" cel="genr.0o.BIO" lst="voko:botanikaj_specioj">Specio</ref>
+      de <ref tip="super" cel="solan.0o">solano</ref>
       (<trd lng="la">Solanum lycopersicum</trd>);
       multe kulturata
-      unu- a&ubreve; plurjara <ref tip="lst" cel="herb.0o" lst="voko:solanoparencoj">herbo</ref> 
+      unu- a&ubreve; plurjara <ref tip="lst" cel="herb.0o" lst="voko:solanoparencoj">herbo</ref>
       kun man&gcirc;eblaj brile ru&gcirc;aj
       <ref tip="prt" cel="ber.0o">beroj</ref>.
     </dif>
+    <bld
+      lok="&WCU;/thumb/7/78/Rajce.jpg/500px-Rajce.jpg"
+      prm="PD"
+      >floroj kaj nematuraj fruktoj &ccirc;e <tld/>ujo
+        <fnt>
+          <aut>Karelj, propra verko</aut>
+          <lok><url ref="&WCW;/File:Rajce.jpg"
+              >https://commons.wikimedia.org/wiki/File:Rajce.jpg</url></lok>
+        </fnt>
+    </bld>
   </snc>
-  <bld lok="../bld/tomat.jpg">
-    <tld/>ujo kun floroj kaj nematuraj fruktoj
-  </bld>
   <trdgrp lng="be">
     <trd>&c_t;&c_a;&c_m;&c_a;&c_t;
     <klr>(&c_r;&c_a;&c_s;&c_mol;&c_l;&c_ib;&c_n;&c_a;)</klr></trd>,
@@ -93,6 +113,7 @@
     <klr>(&c_r;&c_a;&c_s;&c_mol;&c_l;&c_ib;&c_n;&c_a;)</klr></trd>
   </trdgrp>
   <trd lng="ca">tomaquera</trd>
+  <trd lng="de">Tomatenpflanze</trd>
   <trd lng="es">tomatera</trd>
   <trd lng="fr">tomate<klr tip="amb"> (plante)</klr></trd>
   <trd lng="hu">paradicsomn&ouml;v&eacute;ny</trd>
@@ -105,6 +126,9 @@
 </art>
 <!--
 $Log$
+versio 1.37 2026/12/11 18:01:57
+Wolfram Diestel: +ekz, trd de; pli bona bld
+
 versio 1.34 2023/10/21 14:37:42
 revo: transskribo per <pr>
 
@@ -124,8 +148,5 @@ Revision 1.26  2013/08/29 13:10:21  revo
 Wolfram Diestel: referenco al listo bot genroj
 
 Revision 1.25  2013/01/07 01:10:11  revo
-Neil Roberts: Forigo de malplena traduko al la kataluna lingvo
-
-Revision 1.24  2012/08/29 05:10:09  revo
 -->
-</vortaro>
+</vortaro>
