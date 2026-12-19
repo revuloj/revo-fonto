@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <!DOCTYPE vortaro SYSTEM "../dtd/vokoxml.dtd">
 <vortaro>
-<art mrk="$Id: katastr.xml,v 1.21 2026/06/13 23:22:33 revo Exp $">
+<art mrk="$Id: katastr.xml,v 1.22 2026/12/19 08:00:19 revo Exp $">
 <kap>
   <rad>katastr</rad>/o <fnt><bib>JED</bib></fnt>,
   <var><kap><rad var="d">kadastr</rad>/o</kap></var>
@@ -41,6 +41,7 @@
     <trd>rejst&rcaron;&iacute;k pozemk&uring;</trd>,
     <trd>soupis pozemk&uring;</trd>
   </trdgrp>
+  <trd lng="cv">&c_k;&c_a;&c_d;&c_a;&c_s;&c_t;&c_r;</trd>
   <trdgrp lng="de">
     <trd>Kataster</trd>,
     <trd>Grundbuch</trd>
@@ -57,10 +58,11 @@
     <trd>kataszter</trd>
   </trdgrp>
   <trdgrp lng="ja">
-    <trd>&#22320;&#x7C4D;&#x7C3F;  <pr>&#12385;&#x305B;&#x304D;&#x307C;</pr></trd>,
-    <trd>&#x571F;&#22320;&#x53F0;&#x5E33;  <pr>&#12392;&#12385;&#12384;&#12356;&#12385;&#12423;&#12358;</pr></trd>
+    <trd>&#22320;&#31821;&#31807;  <pr>&#12385;&#12379;&#12365;&#12412;</pr></trd>,
+    <trd>&#22303;&#22320;&#21488;&#24115;  <pr>&#12392;&#12385;&#12384;&#12356;&#12385;&#12423;&#12358;</pr></trd>
   </trdgrp>
   <trd lng="nl">kadaster<klr tip="ind"> (register)</klr></trd>
+  <trd lng="oc">cadastre</trd>
   <trdgrp lng="pl">
   <trd>kataster</trd>,
   <trd>spis nieruchomo&sacute;ci</trd>
@@ -71,12 +73,12 @@
     <trd>pozemkov&yacute; register</trd>,
     <trd>s&uacute;pis pozemkov</trd>
   </trdgrp>
-  <trd lng="uk">&#x43A;&c_a;&c_d;&c_a;&c_s;&c_t;&c_r;</trd>
+  <trd lng="uk">&c_k;&c_a;&c_d;&c_a;&c_s;&c_t;&c_r;</trd>
   <trdgrp lng="zh">
-    <trd>&#x7C3F;&#x518A; <pr>b&#xF9;c&#xE8;</pr></trd>,
-    <trd>&#22320;&#x7C4D; <pr>d&#xEC;j&#xED;</pr></trd>,
-    <trd>&#x571F;&#22320;&#x518A; <pr>t&#x1D4;d&#xEC;c&#xE8;</pr></trd>,
-    <trd>&#x571F;&#22320;&#x767B;&#x8A18;&#x518A; <pr>t&#x1D4;d&#xEC;d&emacron;ngj&#xEC;c&#xE8;</pr></trd>
+    <trd>&#31807;&#20874; <pr>b&ugrave;c&egrave;</pr></trd>,
+    <trd>&#22320;&#31821; <pr>d&igrave;j&iacute;</pr></trd>,
+    <trd>&#22303;&#22320;&#20874; <pr>t&#468;d&igrave;c&egrave;</pr></trd>,
+    <trd>&#22303;&#22320;&#30331;&#35352;&#20874; <pr>t&#468;d&igrave;d&emacron;ngj&igrave;c&egrave;</pr></trd>
   </trdgrp>
 </drv>
 
@@ -105,28 +107,36 @@
     <trd lng="pl">kataster</trd>
     <trd lng="ru">&c_k;&c_a;&c_d;&c_a;&c_s;&c_t;&c_r;</trd>
   </snc>
+  <trdgrp lng="ca">
+    <trd>servei del <ind>cadastre</ind></trd>,
+    <trd>oficina del <ind>cadastre</ind></trd>
+  </trdgrp>
   <trdgrp lng="cs">
     <trd>katastr</trd>,
     <trd>katastr&aacute;ln&iacute; &uacute;zem&iacute; obce</trd>,
     <trd>obvod pozemk&uring; obce</trd>
   </trdgrp>
-  <trd lng="ja">&#x571F;&#22320;&#x767B;&#x8A18;&#25152;  <pr>&#12392;&#12385;&#12392;&#12358;&#x304D;&#12375;&#12423;</pr></trd>
+  <trd lng="ja">&#22303;&#22320;&#30331;&#35352;&#25152;  <pr>&#12392;&#12385;&#12392;&#12358;&#12365;&#12375;&#12423;</pr></trd>
   <trdgrp lng="sk">
     <trd>kataster</trd>,
     <trd>katastr&aacute;lne &uacute;zemie</trd>
   </trdgrp>
   <trdgrp lng="uk">
-    <trd>&#x43A;&c_a;&c_d;&c_a;&c_s;&c_t;&c_r;&#x43E;&c_v;&c_je; &c_u;&#x43F;&c_r;&c_a;&c_v;&#x43B;&c_ib;&#x43D;&#x43D;&#x44F;</trd>,
-    <trd>&#x43A;&c_a;&c_d;&c_a;&c_s;&c_t;&c_r;&#x43E;&c_v;&c_a; &c_a;&c_d;&#x43C;&c_ib;&#x43D;&c_ib;&c_s;&c_t;&c_r;&c_a;&c_c;&c_ib;&#x44F;</trd>
+    <trd>&c_k;&c_a;&c_d;&c_a;&c_s;&c_t;&c_r;&c_o;&c_v;&c_je; &c_u;&c_p;&c_r;&c_a;&c_v;&c_l;&c_ib;&c_n;&c_n;&c_ja;</trd>,
+    <trd>&c_k;&c_a;&c_d;&c_a;&c_s;&c_t;&c_r;&c_o;&c_v;&c_a;
+    &c_a;&c_d;&c_m;&c_ib;&c_n;&c_ib;&c_s;&c_t;&c_r;&c_a;&c_c;&c_ib;&c_ja;</trd>
   </trdgrp>
   <trdgrp lng="zh">
-    <trd>&#x571F;&#22320;&#x5C40; <pr>t&#x1D4;d&#xEC;j&#xFA;</pr></trd>,
-    <trd>&#22320;&#x653F;&#x5C40; <pr>d&#xEC;zh&#xE8;ngj&#xFA;</pr></trd>
+    <trd>&#22303;&#22320;&#23616; <pr>t&#468;d&igrave;j&uacute;</pr></trd>,
+    <trd>&#22320;&#25919;&#23616; <pr>d&igrave;zh&egrave;ngj&uacute;</pr></trd>
   </trdgrp>
 </drv>
 </art>
 <!--
 $Log$
+versio 1.22 2026/12/19 08:00:19
+Hector Alos i Font: +trd ca,cv,oc
+
 versio 1.21 2026/06/13 23:22:33
 Noam Mohr: Rekomendo de BL
 
@@ -146,8 +156,5 @@ Revision 1.11  2013/04/08 20:10:15  revo
 Sebastian Cyprych: +trd pl
 
 Revision 1.10  2008/11/23 19:12:53  revo
-Marc Bavant: ~o: sxovis materialon al "terenregistro"
-
-Revision 1.9  2005/11/24 17:32:19  revo
 -->
 </vortaro>
