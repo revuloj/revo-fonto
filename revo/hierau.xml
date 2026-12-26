@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <!DOCTYPE vortaro SYSTEM "../dtd/vokoxml.dtd">
 <vortaro>
-<art mrk="$Id: hierau.xml,v 1.48 2026/09/06 15:27:09 revo Exp $">
+<art mrk="$Id: hierau.xml,v 1.49 2026/12/26 06:00:19 revo Exp $">
 <kap>
    <ofc>*</ofc>
    <rad>hiera&ubreve;</rad>
@@ -74,7 +74,11 @@
    <trd lng="ja">&#26152;&#26085;
    <pr>&#12365;&#12398;&#12358;</pr></trd>
    <trd lng="nl">gisteren</trd>
-   <trd lng="pl">wczoraj</trd>
+   <trdgrp lng="oc">
+    <trd>i&egrave;r</trd>,
+    <trd>ger</trd>
+  </trdgrp>
+  <trd lng="pl">wczoraj</trd>
    <trd lng="pt">ontem</trd>
    <trd lng="ro">ieri</trd>
    <trd lng="ru">&c_v;&c_ch;&c_je;&c_r;&c_a;</trd>
@@ -118,6 +122,8 @@
     </refgrp>
   </snc>
    <trd lng="be">&c_u;&c_ch;&c_o;&c_r;&c_a;&c_sh;&c_n;&c_ib;</trd>
+   <trd lng="ca">d'<ind>ahir</ind></trd>
+   <trd lng="cv">&#1239;&c_n;&c_je;&c_r;&c_h;&c_i;</trd>
    <trd lng="de">gestriger</trd>
    <trd lng="fi">eilinen</trd>
    <trdgrp lng="fr">
@@ -126,6 +132,10 @@
    </trdgrp>
    <trd lng="id">... <ind>kemarin</ind></trd>
    <trd lng="it">di <ind>ieri</ind></trd>
+   <trdgrp lng="oc">
+     <trd>d'<ind>i&egrave;r</ind></trd>,
+     <trd>de <ind>ger</ind></trd>
+   </trdgrp>
    <trd lng="pl">wczorajszy</trd>
   <trd lng="uk">&c_u;&c_ch;&c_o;&c_r;&c_a;&c_sh;&c_n;&c_ib;&c_j;</trd>
   <trdgrp lng="zh">
@@ -173,7 +183,8 @@
    <trd lng="bg">&c_v;&c_ch;&c_je;&c_r;&c_a;&c_sh;&c_n;&c_i;&c_ja;&c_t;
 &c_d;&c_je;&c_n;</trd>
    <trd lng="br">derc'hent</trd>
-   <trd lng="de">Gestern</trd>
+   <trd lng="ca"><klr tip="amb">(el)</klr> dia d'ahir</trd>
+  <trd lng="de">Gestern</trd>
    <trdgrp lng="fi">
      <trd>eilinen <klr tip="amb"> (subst.)</klr></trd>,
      <trd>eilisp&auml;iv&auml;</trd>,
@@ -226,9 +237,14 @@
   </snc>
    <trd lng="be">&c_p;&c_a;&c_z;&c_a;&c_w;&c_ch;&c_o;&c_r;&c_a;</trd>
    <trd lng="bg">&c_z;&c_a;&c_v;&c_ch;&c_je;&c_r;&c_a;</trd>
-   <trd lng="bo">&t_kha;&t_-a;&t_gigu;&t_tsheg;&t_nya;&t_gigu;&t_na;&t_tsheg;&t_ma;&t_tsheg;</trd>
+   <trd lng="bo">&t_kha;&amp;t_-a;&t_gigu;&t_tsheg;&t_nya;&t_gigu;&t_na;&t_tsheg;&t_ma;&t_tsheg;</trd>
   <trd lng="br">derc'hent-dec'h</trd>
-   <trd lng="de">vorgestern</trd>
+   <trdgrp lng="ca">
+    <trd>abans-d&#8217;ahir</trd>,
+    <trd>desp&uacute;s-ahir</trd>
+  </trdgrp>
+  <trd lng="cv">&c_v;&c_i;&#1195;&#1239;&c_m; &c_k;&c_u;&c_n;</trd>
+  <trd lng="de">vorgestern</trd>
    <trdgrp lng="el">
      <trd>&pi;&rho;&omikron;&chi;&theta;&epsilon_ton;&sigma_fina;</trd>,
      <trd>&pi;&rho;&omikron;&chi;&tau;&epsilon_ton;&sigma_fina;</trd>
@@ -256,7 +272,11 @@
    <trd lng="ja">&#19968;&#26152;&#26085;
 <pr>&#12362;&#12392;&#12392;&#12356;</pr></trd>
    <trd lng="nl">eergisteren</trd>
-   <trd lng="pl">przedwczoraj</trd>
+   <trdgrp lng="oc">
+    <trd>davant-i&egrave;r</trd>,
+    <trd>davant-ger</trd>
+  </trdgrp>
+  <trd lng="pl">przedwczoraj</trd>
    <trd lng="pt">anteontem</trd>
    <trd lng="ro">alalt&abreve;ieri</trd>
    <trd lng="ru">&c_p;&c_o;&c_z;&c_a;&c_v;&c_ch;&c_je;&c_r;&c_a;</trd>
@@ -274,6 +294,9 @@
 </art>
 <!--
 $Log$
+versio 1.49 2026/12/26 06:00:19
+Hector Alos i Font: +trd ca,cv,oc
+
 versio 1.48 2026/09/06 15:27:09
 Wolfram Diestel: trd-ordo
 
@@ -293,8 +316,5 @@ versio 1.43 2024/08/06 12:46:05
 Wolfram Diestel: fnt UV, +ref
 
 versio 1.41 2023/10/16 05:55:37
-revo: transskribo per <pr>
-
-versio 1.39 2023/02/02 07:23:30
 -->
 </vortaro>
